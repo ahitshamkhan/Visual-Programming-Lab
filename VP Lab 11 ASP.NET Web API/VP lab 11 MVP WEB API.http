@@ -1,0 +1,6 @@
+@VP_lab_11_MVP_WEB_API_HostAddress = http://localhost:5144
+
+GET {{VP_lab_11_MVP_WEB_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
